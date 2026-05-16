@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprenda Kanban - Guia Básico</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fc;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #ffffff;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            background-color: #ffffff;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+        h2 {
+            color: #1e3c72;
+            border-left: 5px solid #2a5298;
+            padding-left: 12px;
+            margin-top: 0;
+        }
+        
+        /* Simulação Visual do Quadro Kanban */
+        .kanban-board {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 2rem 0;
+        }
+        .kanban-column {
+            background-color: #edf2f7;
+            border-radius: 6px;
+            padding: 1rem;
+        }
+        .column-title {
+            font-weight: bold;
+            text-align: center;
+            padding: 6px;
+            border-radius: 4px;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+        .bg-backlog { background-color: #e53e3e; }
+        .bg-todo { background-color: #3182ce; }
+        .bg-doing { background-color: #dd6b20; }
+        .bg-done { background-color: #38a169; }
+        
+        .kanban-card {
+            background-color: #ffffff;
+            padding: 1rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+            border-left: 4px solid #cbd5e0;
+        }
+
+        ol, ul {
+            padding-left: 1.5rem;
+        }
+        li {
+            margin-bottom: 0.8rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #a0aec0;
+            background-color: #1a202c;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Como Fazer um Quadro Kanban</h1>
+        <p>O guia definitivo e simples para organizar qualquer projeto em equipe</p>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2>1. O que é o Método Kanban?</h2>
+            <p>O Kanban é um sistema visual de gestão de trabalho. Ele mostra exatamente o que precisa ser feito, o que está sendo feito e o que já foi concluído. A grande vantagem é evitar que o grupo fique sobrecarregado e deixar claro quem é o responsável por cada passo.</p>
+        </section>
+
+        <section>
+            <h2>2. A Estrutura de Colunas</h2>
+            <p>Um quadro Kanban clássico (muito parecido com o do seu projeto) organiza-se através de colunas que representam o progresso:</p>
+            
+            <div class="kanban-board">
+                <div class="kanban-column">
+                    <div class="column-title bg-backlog">Backlog</div>
+                    <div class="kanban-card">Ideias de novas páginas</div>
+                    <div class="kanban-card">Pesquisar cores</div>
+                </div>
+                <div class="kanban-column">
+                    <div class="column-title bg-todo">A Fazer (To Do)</div>
+                    <div class="kanban-card">Criar página inicial</div>
+                    <div class="kanban-card">Escrever textos</div>
+                </div>
+                <div class="kanban-column">
+                    <div class="column-title bg-doing">Em Curso (Doing)</div>
+                    <div class="kanban-card">Programando o menu do site...</div>
+                </div>
+                <div class="kanban-column">
+                    <div class="column-title bg-done">Concluído (Done)</div>
+                    <div class="kanban-card">Criar a pasta do projeto ✅</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Passo a Passo para Criar um Kanban</h2>
+            <ol>
+                <li><strong>Defina as Colunas:</strong> Comece com o básico: <em>A Fazer</em>, <em>Em Andamento</em> e <em>Concluído</em>. Você pode adicionar a coluna de <em>Backlog</em> para ideias futuras.</li>
+                <li><strong>Crie Cartões Claros:</strong> Cada cartão deve ser uma tarefa pequena e específica. Evite títulos vagos como "Fazer o trabalho". Prefira "Escrever a introdução".</li>
+                <li><strong>Distribua os Responsáveis:</strong> Coloque o nome de quem vai executar a tarefa direto no cartão.</li>
+                <li><strong>Limite o Trabalho em Andamento:</strong> Não deixe muitas tarefas na coluna "Em Curso" ao mesmo tempo. Termine uma coisa antes de começar outra!</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>4. Dicas Importantes para o Sucesso</h2>
+            <ul>
+                <li><strong>Mantenha Atualizado:</strong> O Kanban só funciona se as pessoas moverem os cartões em tempo real.</li>
+                <li><strong>Faça reuniões rápidas:</strong> Olhem juntos para o quadro por 5 minutos todos os dias para ver se alguém está travado em alguma etapa.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Guia de Organização Ágil</p>
+    </footer>
+
+</body>
+</html>
